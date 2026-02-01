@@ -27,3 +27,9 @@
 
 ### Environmental Product Reports
   - For example Apple publish a manufacture emission estimate for Macbook in their environmental product reports.
+
+### [Carbon Fact](https://www.carbonfact.com/pricing)
+  - Commercial database, to be checked. 
+
+### [UM Carbon Footprint Factsheet](Carbon Footprint Factsheet)
+  - Might be useful digging its data sources. 
