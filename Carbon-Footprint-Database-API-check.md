@@ -31,5 +31,5 @@
 ### [Carbon Fact](https://www.carbonfact.com/pricing)
   - Commercial database, to be checked. 
 
-### [UM Carbon Footprint Factsheet](Carbon Footprint Factsheet)
+### [UM Carbon Footprint Factsheet](https://css.umich.edu/publications/factsheets/sustainability-indicators/carbon-footprint-factsheet#references)
   - Might be useful digging its data sources. 
